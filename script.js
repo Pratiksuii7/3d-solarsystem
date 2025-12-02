@@ -127,7 +127,7 @@ function onPlanetClick(event){
         infopanel.innerHTML = `
         <h2 class="text-xl font-bold text-yellow-400">Sun</h2>
         <p class="text-sm text-gray-400">
-            The center of our solar system, powering all orbits. <a href="/information/index.html">You can get more information from here.</a>
+            The center of our solar system, powering all orbits. <a href="/information.html">You can get more information from here.</a>
         </p>`;
     }
 }
