@@ -1,0 +1,13 @@
+body{
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+}
+
+canvas{
+    display: block;
+}
+
+.info-box{
+    background-color: blur(8px);
+}

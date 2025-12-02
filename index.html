@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3d solar system</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <!--Gotta make camera op-->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script> 
+</head>
+<body class="bg-gray-900">
+<div id="container"></div>
+
+<div id="info-panel" class="info-box fixed top-4 right-4 p-4 round xl text-white max-w-xs md:max-w-md w-full">
+    <h1 class="text-2xl font-bold mb-2 text-yellow-400">3D Solar Systerm</h1>
+    <p class="text-sm text-gray-300">
+        Click and drag to rotate the view. Scroll to zoom in and out and have fun :xd;
+    </p>
+    <div id="current-planet" class="">
+        <h2 class="text-lg font-semibold text-blue-300">8 Planets</h2>
+        <p class="text-xs text-gray-400">The 8 planets are given(Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune), enjoy the model. <br>
+            <strong>Challenge:</strong> If you click any planet then a short description arrives, try to do it. </p>
+            <a href="/information/information.html">You can get more information from here.</a>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
